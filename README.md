@@ -29,11 +29,19 @@ https://github.com/jacopotediosi/OctoPrint-Telegram/archive/master.zip
 
 For full installation and usage instructions, available features, configuration guidance, and common troubleshooting steps, please refer to the **[plugin’s Wiki](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki)**.
 
-## Support the project
+## Please consider donating ❤️
 
-This project is distributed for free and maintained entirely by volunteers, who do their best to develop it in their spare time, gather feedback and reports from users, and fix issues.
+Over the past few years I've spent countless hours in front of my laptop making your experience better. Curious about what that looks like? [Read the story of my journey contributing to OctoPrint](https://medium.com/@jacopotediosi/1001-ways-to-contribute-to-open-source-my-journey-with-octoprint-db29faa07f53).
 
-If you'd like to support the maintainers of this project, you can donate via the **[GitHub Sponsor page](https://github.com/sponsors/jacopotediosi)** :heart:.
+I've submitted hundreds of PRs to the OctoPrint core and to other plugins, and I regularly maintain widely used OctoPrint plugins such as [OctoPrint-Telegram](https://github.com/jacopotediosi/OctoPrint-Telegram) and [OctoPrint-PrettyGCode](https://github.com/jacopotediosi/OctoPrint-PrettyGCode).
+
+All of this is for free, because I enjoy contributing to open source and being socially useful, but I have bills to pay too.
+
+If you like what you see, if you find one of the plugins I've developed handy, if you sometimes catch yourself thinking "wow, this feature is clean", please consider supporting me with a donation.
+
+<a href="https://github.com/sponsors/jacopotediosi"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"></a>
+<a href="https://ko-fi.com/jacopotediosi"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi"></a>
+<a href="https://paypal.me/jacopotediosi"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal"></a>
 
 ## Contacts
 
